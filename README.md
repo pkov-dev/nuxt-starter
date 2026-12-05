@@ -2,6 +2,8 @@
 
 Nuxt 4 + Vue 3 + TypeScript starter.
 
+A template for full-stack Nuxt apps: each business area is a Nuxt layer with its own pages, API routes and tables, data lives in PostgreSQL with Drizzle ORM, and Zod validates input and environment variables on the server. Security headers, CSP and CSRF come from nuxt-security. Lint, type and docs checks run in git hooks and in CI on GitHub Actions. The repo is set up for work with AI coding agents: [CLAUDE.md](CLAUDE.md) and [docs/](docs/README.md) give the agent the project rules and context.
+
 Architecture and decisions: [docs/](docs/README.md). Rules for contributors: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Stack
